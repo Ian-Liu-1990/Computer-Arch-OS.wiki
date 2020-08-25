@@ -54,3 +54,7 @@
 ### 時脈頻率(Clock Rates)
 * **定義** : 單位時間所完成的次數，[即**一秒內完成來回幾次**]()
 
+`時脈頻率(Clock Rates) = 1 \/時脈週期時間(Clock Cycles Times)`
+
+### MIPS
+* MIPS = [**所需指令數 \/ (CPU * 10^6) = Clock Rates \/ (CPI * 10^6)**]()
