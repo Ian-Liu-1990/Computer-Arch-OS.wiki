@@ -36,7 +36,7 @@
     * 高速列印
         * LPS(line per second)
 3. [磁碟**轉速**]()
-   * [**RPM(revolutions per minute) : revolutions per minute)**]() : 硬碟轉速單位
+   * [**RPM(revolutions per minute)**]() : 硬碟每秒旋轉速單位
    * **旋轉1/2** : 最多旋轉1圈 最少不用旋轉 故相加/2
         1. [給轉速求平均延遲時間[正推]](https://yamol.tw/item-1183%E3%80%80%E8%8B%A5%E4%B8%80%E7%A3%81%E7%A2%9F%E6%A9%9F%E7%9A%84%E8%BD%89%E9%80%9F%E7%82%BA%E6%AF%8F%E5%88%86%E9%90%985400%E8%BD%89%EF%BC%8C%E5%89%87%E5%85%B6%E6%97%8B%E8%BD%89%E5%BB%B6%E9%81%B2%E6%99%82%E9%96%93%E5%B9%B3%E5%9D%87%E7%B4%84%E7%82%BA%28A%292...-295167.htm)
         2. [給平均延遲時間 求 轉速[逆推]](https://yamol.tw/item-+++3+%E8%8B%A5%E4%B8%80%E5%80%8B%E7%A1%AC%E7%A2%9F%E7%9A%84%E5%B9%B3%E5%9D%87%E6%97%8B%E8%BD%89%E5%BB%B6%E9%81%B2%EF%BC%88average+rotation+delay..-1843859.htm)
